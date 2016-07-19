@@ -1,5 +1,11 @@
-*switched from zenity for GUI to FLTK, so the front end is currently being completely redesigned to use this new format.
+*change all use of directories to follow the newly added generic environment build variables
 
-*helper scripts to add external plugins to Pacer's Component directory during testing as well as to move them back out for updating Pacer
+*re-establish automation between files that were modified for debugging today(July 19th)
 
-*will soon begin data collection to generate the Jacobian described by using the Pacer provided links model to generate data on what limits each morphological change activates.
+*fully implement cmake for the whole poseListener branch
+
+*fix stringbuilder issues in poseListener, trajectory-table, and error-check
+
+*redesign scripts to move plugins in poseListener branch to Pacer's plugin folder, as well as redesign the script to check if the model has active feet
+
+*reapply modifications to Sample.cpp that were removed for debugging
