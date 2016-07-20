@@ -1,10 +1,8 @@
 *fully implement cmake for the whole poseListener branch
 
-*fix stringbuilder issues in poseListener, trajectory-table, and error-check
+*fix issues with the slider window failing to pass variables to the environment
 
-*redesign scripts to move plugins in poseListener branch to Pacer's plugin folder, as well as redesign the script to check if the model has active feet
-
-*reapply modifications to Sample.cpp that were removed for debugging
+*fix bash looping issue and include use of decimals
 
 *modify comments reflect recent changes to code, along with how each file fits into to the overall design plan
 
