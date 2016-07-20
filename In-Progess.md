@@ -1,8 +1,6 @@
 *fully implement cmake for the whole poseListener branch
 
-*fix issues with the slider window failing to pass variables to the environment
-
-*fix bash looping issue and include use of decimals
+*in general, deal with issues causes by child processes/environment variable use
 
 *modify comments reflect recent changes to code, along with how each file fits into to the overall design plan
 
