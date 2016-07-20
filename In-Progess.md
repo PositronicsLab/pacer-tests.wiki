@@ -1,7 +1,3 @@
-*change all use of directories to follow the newly added generic environment build variables
-
-*re-establish automation between files that were modified for debugging today(July 19th)
-
 *fully implement cmake for the whole poseListener branch
 
 *fix stringbuilder issues in poseListener, trajectory-table, and error-check
