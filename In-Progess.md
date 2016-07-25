@@ -1,9 +1,9 @@
 *fully implement cmake for the whole poseListener branch
 
-*in general, deal with issues causes by child processes
+*clean code/replace generic variable names/add comments
 
-*modify comments reflect recent changes to code, along with how each file fits into to the overall design plan
+*add exit case where no torque/velocity limit is exceeded
 
-*add a ReadMe
+*reapply active-feet check
 
-*use front end screen shots to make the getting started page
+*make the gui prettier
