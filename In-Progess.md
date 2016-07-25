@@ -9,3 +9,5 @@
 *checks to prevent negative values for robot parts so the simulation doesn't crash
 
 *make the gui prettier
+
+*fix model selection issues
