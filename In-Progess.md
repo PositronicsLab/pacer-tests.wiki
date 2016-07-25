@@ -11,3 +11,5 @@
 *make the gui prettier
 
 *fix model selection issues
+
+*edit sample.cpp to make sure models load properly
