@@ -17,6 +17,7 @@ Using pacer-tests to improve a robot model:
       1. sets Maximum velocity
       2. sets change in velocity
       3. sets size of sliding window in lines of trajectories.
+      4. Whenever there is an exit button, it will completely quit the simulation and nothing will move forward until next is pressed
 
    3. The simulation will generate the model with the initial parameters and run a kinematic simulation of the model, creating a file to hold the position, velocity, and acceleration of all joints for each change in velocity, starting at the first and ending at the maximum velocity.
 
