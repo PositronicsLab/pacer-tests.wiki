@@ -5,7 +5,12 @@ Using pacer-tests to improve a robot model:
    2. The user may either start up the gui through the start executable or the modify and run the execute.sh bash file and input the size of the sliding window during testing, the maximum velocity that will be tested, and the change in velocity that will occur between each generation of poseSets.
 
        Image of start:
-       ![](https://cloud.githubusercontent.com/assets/11771729/17669491/d56381b0-62db-11e6-8169-fe5e642259e0.png)
+       
+
+
+
+
+   ![](https://cloud.githubusercontent.com/assets/11771729/17669491/d56381b0-62db-11e6-8169-fe5e642259e0.png)
 
 
 
