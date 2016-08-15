@@ -24,7 +24,7 @@ Using pacer-tests to improve a robot model:
 
      Jacobian gui window:
 
-
+     ![](https://cloud.githubusercontent.com/assets/11771729/17669516/e9814f38-62db-11e6-8551-d5c4933cdb39.png)
 
     1. sliders to edit parameters
     2. Jacobian
