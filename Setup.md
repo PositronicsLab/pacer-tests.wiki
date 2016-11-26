@@ -19,6 +19,6 @@ Using pacer-tests to improve a robot model:
 
      Jacobian gui window:
 
-     ![](https://cloud.githubusercontent.com/assets/11771729/17669516/e9814f38-62db-11e6-8551-d5c4933cdb39.png)
+     ![](https://cloud.githubusercontent.com/assets/11771729/20638897/135c7782-b382-11e6-8bf2-772354f3bbc5.png)
 
    7. Once the user has made their modifications to the model, the process starts over at step 3 with the new parameters.
